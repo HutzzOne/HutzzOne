@@ -4,7 +4,7 @@ Back-end developer in training, focused on **Python** and **REST APIs**.
 
 - 🔭 Currently building APIs with **FastAPI**, **SQLAlchemy** and **JWT**
 - 🌱 Learning: automated tests, Docker and deployment
-- 📫 Reach me: gabriellustosags@gmail.com · [LinkedIn](https://www.linkedin.com/in/YOUR-USER)
+- 📫 Reach me: gabriellustosags@gmail.com · [LinkedIn](https://www.linkedin.com/in/gabriellustosadev/)
 
 ## 🚀 Featured project
 
